@@ -21,6 +21,7 @@ export default {
   ssr: true,
   async prerender() {
     return [
+      "/",
       "/legal/terms-of-service",
       "/legal/privacy-policy",
       "/blog",
@@ -29,6 +30,12 @@ export default {
       ...urls,
     ];
   },
+ /*
+  async prerender() {
+    // Capacitorアプリではprerenderは不要
+    return [];
+  },
+  */
   presets: [
     ...(process.env.VERCEL_ENV === "production" ? [vercelPreset()] : []),
   ],

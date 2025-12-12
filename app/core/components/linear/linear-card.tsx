@@ -4,7 +4,7 @@ import { linearTheme } from '~/core/lib/theme';
 
 export interface LinearCardProps extends React.HTMLAttributes<HTMLDivElement> {
   variant?: 'default' | 'elevated' | 'outlined' | 'gradient';
-  padding?: 'sm' | 'md' | 'lg' | 'xl';
+  padding?: 'sm' | 'md' | 'lg' | 'xl' | 'none';
   children: React.ReactNode;
   hoverable?: boolean;
 }
